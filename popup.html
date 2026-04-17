@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YT Vault</title>
+    <link rel="stylesheet" href="popup.css">
+    <script src="popup.js" defer></script>
+  </head>
+  <body>
+    <main class="popup">
+      <header class="popup-header">
+        <div class="brand">
+          <span class="brand-logo">YT Vault</span>
+          <span class="version-badge">v1.0.0</span>
+        </div>
+      </header>
+
+      <section class="status-card">
+        <div class="status-line">
+          <span id="helperDot" class="status-dot offline" aria-hidden="true"></span>
+          <span id="helperText">Checking helper status...</span>
+        </div>
+        <p id="quickStart" class="quick-start hidden">Run: <code>cd helper && node server.js</code></p>
+      </section>
+
+      <section class="settings-card">
+        <label class="field">
+          <span>Download directory</span>
+          <input id="downloadDirectory" type="text" maxlength="120" placeholder="YT-Vault">
+        </label>
+
+        <label class="field">
+          <span>Default quality</span>
+          <select id="defaultQuality">
+            <option value="best">Best (original)</option>
+            <option value="2160p">2160p (4K)</option>
+            <option value="1440p">1440p</option>
+            <option value="1080p">1080p</option>
+            <option value="720p">720p</option>
+            <option value="480p">480p</option>
+            <option value="360p">360p</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Default format</span>
+          <select id="defaultFormat">
+            <option value="original">Best (original)</option>
+            <option value="mp4">MP4</option>
+            <option value="webm">WebM</option>
+            <option value="mkv">MKV</option>
+          </select>
+        </label>
+
+        <div class="button-row">
+          <button id="saveSettings" type="button" class="btn btn-primary">Save Settings</button>
+          <button id="openDownloadsFolder" type="button" class="btn btn-secondary">Open Downloads Folder</button>
+        </div>
+      </section>
+
+      <section class="github-card">
+        <a
+          id="githubLink"
+          href="https://github.com/yt-vault/yt-vault"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub Repository <span id="starCount" class="star-count">★</span>
+        </a>
+      </section>
+
+      <footer class="popup-footer">Made with YT Vault • MIT License</footer>
+    </main>
+  </body>
+</html>

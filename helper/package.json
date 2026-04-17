@@ -1,0 +1,18 @@
+{
+  "name": "yt-vault-helper",
+  "version": "1.0.0",
+  "description": "Local yt-dlp wrapper server for YT Vault extension",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "lint": "eslint ../background.js ../content.js ../popup.js ./server.js"
+  },
+  "devDependencies": {
+    "eslint": "8.57.1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

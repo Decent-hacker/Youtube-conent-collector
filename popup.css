@@ -1,0 +1,158 @@
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-width: 330px;
+  background: linear-gradient(155deg, #0f172a, #1e293b);
+  color: #e2e8f0;
+  font-family: "Segoe UI", "Noto Sans", sans-serif;
+}
+
+.popup {
+  display: grid;
+  gap: 10px;
+  padding: 12px;
+}
+
+.popup-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-logo {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.version-badge {
+  border: 1px solid #334155;
+  background: #020617;
+  color: #94a3b8;
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 11px;
+}
+
+.status-card,
+.settings-card,
+.github-card {
+  border: 1px solid #334155;
+  border-radius: 10px;
+  background: #0b1224;
+  padding: 10px;
+}
+
+.status-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.status-dot.online {
+  background: #22c55e;
+  box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.2);
+}
+
+.status-dot.offline {
+  background: #ef4444;
+  box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.2);
+}
+
+.quick-start {
+  margin: 8px 0 0;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.quick-start code {
+  color: #f8fafc;
+}
+
+.hidden {
+  display: none;
+}
+
+.settings-card {
+  display: grid;
+  gap: 10px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+input,
+select {
+  min-height: 34px;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background: #020617;
+  color: #e2e8f0;
+  padding: 0 8px;
+}
+
+.button-row {
+  display: grid;
+  gap: 8px;
+}
+
+.btn {
+  min-height: 36px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: linear-gradient(145deg, #0ea5e9, #0284c7);
+  color: #f8fafc;
+}
+
+.btn-secondary {
+  background: #0f172a;
+  border-color: #334155;
+  color: #e2e8f0;
+}
+
+.btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.github-card a {
+  color: #7dd3fc;
+  text-decoration: none;
+  font-size: 13px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.star-count {
+  color: #f59e0b;
+}
+
+.popup-footer {
+  text-align: center;
+  font-size: 11px;
+  color: #94a3b8;
+}
